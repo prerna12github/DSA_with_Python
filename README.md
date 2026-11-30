@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2530-maximal-score-after-applying-k-operations](https://github.com/prerna12github/DSA_with_Python/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2643-row-with-maximum-ones](https://github.com/prerna12github/DSA_with_Python/tree/master/2643-row-with-maximum-ones) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
+| [3634-minimum-removals-to-balance-array](https://github.com/prerna12github/DSA_with_Python/tree/master/3634-minimum-removals-to-balance-array) |
 | [3719-longest-balanced-subarray-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3719-longest-balanced-subarray-i) |
 ## Matrix
 |  |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1834-single-threaded-cpu](https://github.com/prerna12github/DSA_with_Python/tree/master/1834-single-threaded-cpu) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/prerna12github/DSA_with_Python/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2007-find-original-array-from-doubled-array](https://github.com/prerna12github/DSA_with_Python/tree/master/2007-find-original-array-from-doubled-array) |
+| [3634-minimum-removals-to-balance-array](https://github.com/prerna12github/DSA_with_Python/tree/master/3634-minimum-removals-to-balance-array) |
 ## Counting
 |  |
 | ------- |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1539-kth-missing-positive-number](https://github.com/prerna12github/DSA_with_Python/tree/master/1539-kth-missing-positive-number) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/prerna12github/DSA_with_Python/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1901-find-a-peak-element-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/1901-find-a-peak-element-ii) |
+| [3634-minimum-removals-to-balance-array](https://github.com/prerna12github/DSA_with_Python/tree/master/3634-minimum-removals-to-balance-array) |
 ## Greedy
 |  |
 | ------- |
@@ -343,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1248-count-number-of-nice-subarrays](https://github.com/prerna12github/DSA_with_Python/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/prerna12github/DSA_with_Python/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/prerna12github/DSA_with_Python/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3634-minimum-removals-to-balance-array](https://github.com/prerna12github/DSA_with_Python/tree/master/3634-minimum-removals-to-balance-array) |
 ## Design
 |  |
 | ------- |
