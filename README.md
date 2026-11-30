@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2530-maximal-score-after-applying-k-operations](https://github.com/prerna12github/DSA_with_Python/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2643-row-with-maximum-ones](https://github.com/prerna12github/DSA_with_Python/tree/master/2643-row-with-maximum-ones) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
+| [3719-longest-balanced-subarray-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3719-longest-balanced-subarray-i) |
 ## Matrix
 |  |
 | ------- |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1832-check-if-the-sentence-is-pangram](https://github.com/prerna12github/DSA_with_Python/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2007-find-original-array-from-doubled-array](https://github.com/prerna12github/DSA_with_Python/tree/master/2007-find-original-array-from-doubled-array) |
 | [3713-longest-balanced-substring-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3713-longest-balanced-substring-i) |
+| [3719-longest-balanced-subarray-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3719-longest-balanced-subarray-i) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1004-max-consecutive-ones-iii](https://github.com/prerna12github/DSA_with_Python/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/prerna12github/DSA_with_Python/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/prerna12github/DSA_with_Python/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3719-longest-balanced-subarray-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3719-longest-balanced-subarray-i) |
 ## Sorting
 |  |
 | ------- |
@@ -212,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0215-kth-largest-element-in-an-array](https://github.com/prerna12github/DSA_with_Python/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/prerna12github/DSA_with_Python/tree/master/0347-top-k-frequent-elements) |
+| [3719-longest-balanced-subarray-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3719-longest-balanced-subarray-i) |
 ## String
 |  |
 | ------- |
@@ -400,4 +404,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3713-longest-balanced-substring-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3713-longest-balanced-substring-i) |
+## Segment Tree
+|  |
+| ------- |
+| [3719-longest-balanced-subarray-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3719-longest-balanced-subarray-i) |
 <!---LeetCode Topics End-->
