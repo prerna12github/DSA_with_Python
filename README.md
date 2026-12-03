@@ -305,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/prerna12github/DSA_with_Python/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/prerna12github/DSA_with_Python/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/prerna12github/DSA_with_Python/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/prerna12github/DSA_with_Python/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
 ## Manacher
 |  |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0206-reverse-linked-list](https://github.com/prerna12github/DSA_with_Python/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/prerna12github/DSA_with_Python/tree/master/0237-delete-node-in-a-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/prerna12github/DSA_with_Python/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Sliding Window
 |  |
 | ------- |
