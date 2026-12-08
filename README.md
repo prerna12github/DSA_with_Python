@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0205-isomorphic-strings](https://github.com/prerna12github/DSA_with_Python/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/prerna12github/DSA_with_Python/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/prerna12github/DSA_with_Python/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/prerna12github/DSA_with_Python/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/prerna12github/DSA_with_Python/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/prerna12github/DSA_with_Python/tree/master/0496-next-greater-element-i) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0229-majority-element-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/0229-majority-element-ii) |
 | [0295-find-median-from-data-stream](https://github.com/prerna12github/DSA_with_Python/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/prerna12github/DSA_with_Python/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/prerna12github/DSA_with_Python/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/prerna12github/DSA_with_Python/tree/master/0451-sort-characters-by-frequency) |
 | [0846-hand-of-straights](https://github.com/prerna12github/DSA_with_Python/tree/master/0846-hand-of-straights) |
 | [0976-largest-perimeter-triangle](https://github.com/prerna12github/DSA_with_Python/tree/master/0976-largest-perimeter-triangle) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0038-count-and-say](https://github.com/prerna12github/DSA_with_Python/tree/master/0038-count-and-say) |
 | [0205-isomorphic-strings](https://github.com/prerna12github/DSA_with_Python/tree/master/0205-isomorphic-strings) |
 | [0345-reverse-vowels-of-a-string](https://github.com/prerna12github/DSA_with_Python/tree/master/0345-reverse-vowels-of-a-string) |
+| [0389-find-the-difference](https://github.com/prerna12github/DSA_with_Python/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/prerna12github/DSA_with_Python/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/prerna12github/DSA_with_Python/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/prerna12github/DSA_with_Python/tree/master/0443-string-compression) |
@@ -330,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0078-subsets](https://github.com/prerna12github/DSA_with_Python/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/prerna12github/DSA_with_Python/tree/master/0260-single-number-iii) |
+| [0389-find-the-difference](https://github.com/prerna12github/DSA_with_Python/tree/master/0389-find-the-difference) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/prerna12github/DSA_with_Python/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Backtracking
 |  |
