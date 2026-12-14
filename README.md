@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/prerna12github/DSA_with_Python/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prerna12github/DSA_with_Python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/prerna12github/DSA_with_Python/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/prerna12github/DSA_with_Python/tree/master/0013-roman-to-integer) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/prerna12github/DSA_with_Python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0142-linked-list-cycle-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/prerna12github/DSA_with_Python/tree/master/0169-majority-element) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0007-reverse-integer](https://github.com/prerna12github/DSA_with_Python/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/prerna12github/DSA_with_Python/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/prerna12github/DSA_with_Python/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/prerna12github/DSA_with_Python/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/prerna12github/DSA_with_Python/tree/master/0029-divide-two-integers) |
 | [0509-fibonacci-number](https://github.com/prerna12github/DSA_with_Python/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/prerna12github/DSA_with_Python/tree/master/0976-largest-perimeter-triangle) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0003-longest-substring-without-repeating-characters](https://github.com/prerna12github/DSA_with_Python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/prerna12github/DSA_with_Python/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/prerna12github/DSA_with_Python/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/prerna12github/DSA_with_Python/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/prerna12github/DSA_with_Python/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/prerna12github/DSA_with_Python/tree/master/0038-count-and-say) |
 | [0205-isomorphic-strings](https://github.com/prerna12github/DSA_with_Python/tree/master/0205-isomorphic-strings) |
