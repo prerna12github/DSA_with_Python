@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/prerna12github/DSA_with_Python/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/prerna12github/DSA_with_Python/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/prerna12github/DSA_with_Python/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/prerna12github/DSA_with_Python/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prerna12github/DSA_with_Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/prerna12github/DSA_with_Python/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prerna12github/DSA_with_Python/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0005-longest-palindromic-substring](https://github.com/prerna12github/DSA_with_Python/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/prerna12github/DSA_with_Python/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/prerna12github/DSA_with_Python/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/prerna12github/DSA_with_Python/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/prerna12github/DSA_with_Python/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/prerna12github/DSA_with_Python/tree/master/0038-count-and-say) |
 | [0205-isomorphic-strings](https://github.com/prerna12github/DSA_with_Python/tree/master/0205-isomorphic-strings) |
@@ -443,4 +445,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/0142-linked-list-cycle-ii) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/prerna12github/DSA_with_Python/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
