@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0496-next-greater-element-i](https://github.com/prerna12github/DSA_with_Python/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/prerna12github/DSA_with_Python/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/prerna12github/DSA_with_Python/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/prerna12github/DSA_with_Python/tree/master/0907-sum-of-subarray-minimums) |
 | [1021-remove-outermost-parentheses](https://github.com/prerna12github/DSA_with_Python/tree/master/1021-remove-outermost-parentheses) |
 | [1544-make-the-string-great](https://github.com/prerna12github/DSA_with_Python/tree/master/1544-make-the-string-great) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0232-implement-queue-using-stacks](https://github.com/prerna12github/DSA_with_Python/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/prerna12github/DSA_with_Python/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/prerna12github/DSA_with_Python/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/prerna12github/DSA_with_Python/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0402-remove-k-digits](https://github.com/prerna12github/DSA_with_Python/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/prerna12github/DSA_with_Python/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/prerna12github/DSA_with_Python/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/prerna12github/DSA_with_Python/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/prerna12github/DSA_with_Python/tree/master/2104-sum-of-subarray-ranges) |
 ## Quickselect
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/prerna12github/DSA_with_Python/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/prerna12github/DSA_with_Python/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/prerna12github/DSA_with_Python/tree/master/0901-online-stock-span) |
 ## Tree
 |  |
 | ------- |
