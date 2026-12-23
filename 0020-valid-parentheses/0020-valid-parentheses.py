@@ -2,19 +2,21 @@ class Solution:
     def isValid(self, s: str) -> bool:
 
         stack = []
-        for ch in s :
-            if ch == '(' or ch == '{' or ch == '[':
-                stack.append(ch)
+        for char in s:
+            if char == "(":
+                stack.append(")")
+            elif char == "{":
+                stack.append("}")
+            elif char == "[":
+                stack.append("]")
             else:
-                if not stack :
-                    return False
-                top = stack.pop()
-                if ch == ')' and top != '(' :
-                    return False
-                if ch == '}' and top != '{' :
-                    return False
-                if ch == ']' and top != '[':
-                    return False
-        return len(stack) == 0                       
+                if not stack or stack[-1] != char:
+                  return False
+                else:
+                    stack.pop()
+        return len(stack) == 0            
+
+
+                        
 
         
