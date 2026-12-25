@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0012-integer-to-roman](https://github.com/prerna12github/DSA_with_Python/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/prerna12github/DSA_with_Python/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/prerna12github/DSA_with_Python/tree/master/0029-divide-two-integers) |
+| [0224-basic-calculator](https://github.com/prerna12github/DSA_with_Python/tree/master/0224-basic-calculator) |
 | [0509-fibonacci-number](https://github.com/prerna12github/DSA_with_Python/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/prerna12github/DSA_with_Python/tree/master/0976-largest-perimeter-triangle) |
 | [1248-count-number-of-nice-subarrays](https://github.com/prerna12github/DSA_with_Python/tree/master/1248-count-number-of-nice-subarrays) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0020-valid-parentheses](https://github.com/prerna12github/DSA_with_Python/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/prerna12github/DSA_with_Python/tree/master/0038-count-and-say) |
 | [0205-isomorphic-strings](https://github.com/prerna12github/DSA_with_Python/tree/master/0205-isomorphic-strings) |
+| [0224-basic-calculator](https://github.com/prerna12github/DSA_with_Python/tree/master/0224-basic-calculator) |
 | [0345-reverse-vowels-of-a-string](https://github.com/prerna12github/DSA_with_Python/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/prerna12github/DSA_with_Python/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/prerna12github/DSA_with_Python/tree/master/0402-remove-k-digits) |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0020-valid-parentheses](https://github.com/prerna12github/DSA_with_Python/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/prerna12github/DSA_with_Python/tree/master/0042-trapping-rain-water) |
+| [0224-basic-calculator](https://github.com/prerna12github/DSA_with_Python/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/prerna12github/DSA_with_Python/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/prerna12github/DSA_with_Python/tree/master/0232-implement-queue-using-stacks) |
 | [0402-remove-k-digits](https://github.com/prerna12github/DSA_with_Python/tree/master/0402-remove-k-digits) |
@@ -346,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/prerna12github/DSA_with_Python/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/prerna12github/DSA_with_Python/tree/master/0224-basic-calculator) |
 | [0509-fibonacci-number](https://github.com/prerna12github/DSA_with_Python/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
