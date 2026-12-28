@@ -1,39 +1,43 @@
 class Solution:
     def searchRange(self, nums: list[int], target: int) -> list[int]:
-        n = len(nums)
-        left_most = self.search_left(nums,target,n)
-        right_most = self.search_right(nums,target,n)
-        return [left_most,right_most]
+          n = len(nums)
+          left_index = self.left_sorted(nums,target,n)
+          right_index = self.right_sorted(nums,target,n)
+          return [left_index,right_index]
 
-    def search_left(self,nums,target,n):
+    def left_sorted(self,nums,target,n):   
         l = 0
         r = n-1
-        left_most = -1
-        while(l<=r):
-            mid = l+ (r-l)//2
-            if nums[mid] == target:
-                left_most = mid
-                r = mid-1
-            elif nums[mid] < target:
-                l = mid+1
+        left_index = -1
+        while l <= r:
+            mid = l + (r-l)//2
+            if target == nums[mid]:
+                left_index = mid
+                r = mid - 1
+            elif target > nums[mid]:
+                l = mid + 1
             else:
-                r = mid-1
-        return left_most    
+                r = mid -1
+        return left_index
 
-    def search_right(self,nums,target,n):
+    def right_sorted(self,nums,target,n):   
         l = 0
         r = n-1
-        right_most = -1
-        while(l<=r):
-            mid = l+ (r-l)//2
-            if nums[mid] == target:
-                right_most = mid
-                l = mid+1
-            elif nums[mid] < target:
-                l = mid+1
+        right_index = -1
+        while l <= r:
+            mid = l + (r-l)//2
+            if target == nums[mid]:
+                right_index = mid
+                l = mid + 1
+            elif target > nums[mid]:
+                l = mid + 1
             else:
-                r = mid-1
-        return right_most                   
+                r = mid -1
+        return right_index
+           
+
+
+
 
 
 
