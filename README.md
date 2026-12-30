@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2104-sum-of-subarray-ranges](https://github.com/prerna12github/DSA_with_Python/tree/master/2104-sum-of-subarray-ranges) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/prerna12github/DSA_with_Python/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2643-row-with-maximum-ones](https://github.com/prerna12github/DSA_with_Python/tree/master/2643-row-with-maximum-ones) |
+| [2951-find-the-peaks](https://github.com/prerna12github/DSA_with_Python/tree/master/2951-find-the-peaks) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3634-minimum-removals-to-balance-array](https://github.com/prerna12github/DSA_with_Python/tree/master/3634-minimum-removals-to-balance-array) |
 | [3719-longest-balanced-subarray-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3719-longest-balanced-subarray-i) |
@@ -458,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Enumeration
 |  |
 | ------- |
+| [2951-find-the-peaks](https://github.com/prerna12github/DSA_with_Python/tree/master/2951-find-the-peaks) |
 | [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3713-longest-balanced-substring-i](https://github.com/prerna12github/DSA_with_Python/tree/master/3713-longest-balanced-substring-i) |
 ## Segment Tree
