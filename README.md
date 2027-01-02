@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0013-roman-to-integer](https://github.com/prerna12github/DSA_with_Python/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/prerna12github/DSA_with_Python/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/prerna12github/DSA_with_Python/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/prerna12github/DSA_with_Python/tree/master/0050-powx-n) |
 | [0224-basic-calculator](https://github.com/prerna12github/DSA_with_Python/tree/master/0224-basic-calculator) |
 | [0509-fibonacci-number](https://github.com/prerna12github/DSA_with_Python/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/prerna12github/DSA_with_Python/tree/master/0976-largest-perimeter-triangle) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/prerna12github/DSA_with_Python/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/prerna12github/DSA_with_Python/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/prerna12github/DSA_with_Python/tree/master/0224-basic-calculator) |
 | [0509-fibonacci-number](https://github.com/prerna12github/DSA_with_Python/tree/master/0509-fibonacci-number) |
