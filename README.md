@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prerna12github/DSA_with_Python/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/prerna12github/DSA_with_Python/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/prerna12github/DSA_with_Python/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/prerna12github/DSA_with_Python/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/prerna12github/DSA_with_Python/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/prerna12github/DSA_with_Python/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/prerna12github/DSA_with_Python/tree/master/0078-subsets) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/prerna12github/DSA_with_Python/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/prerna12github/DSA_with_Python/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/prerna12github/DSA_with_Python/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/prerna12github/DSA_with_Python/tree/master/0240-search-a-2d-matrix-ii) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0012-integer-to-roman](https://github.com/prerna12github/DSA_with_Python/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/prerna12github/DSA_with_Python/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/prerna12github/DSA_with_Python/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/prerna12github/DSA_with_Python/tree/master/0048-rotate-image) |
 | [0224-basic-calculator](https://github.com/prerna12github/DSA_with_Python/tree/master/0224-basic-calculator) |
 | [0509-fibonacci-number](https://github.com/prerna12github/DSA_with_Python/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/prerna12github/DSA_with_Python/tree/master/0976-largest-perimeter-triangle) |
